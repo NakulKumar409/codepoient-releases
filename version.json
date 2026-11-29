@@ -3,9 +3,9 @@
   "version": "1.2.1",
   "versionCode": 13,
   "downloadUrl": "https://github.com/NakulKumar409/codepoient-releases/releases/latest/download/codepoint.apk",
-  "apkSizeMb": 160.92,
+  "apkSizeMb": 93.28,
   "packageName": "com.codepoint.app",
-  "sha256": "0a879ccc38972018f3553739275e84520efa57f97d26556023a344594abceb08",
+  "sha256": "5bf20d4c7dbab554170f5361ed99821f9f4eb192d6f2f54709ee533cb6ef179b",
   "githubReleaseUrl": "https://github.com/NakulKumar409/codepoient-releases/releases",
   "storageProvider": "github",
   "changelog": [
@@ -15,6 +15,6 @@
   ],
   "forceUpdate": false,
   "minAndroidVersion": "Android 8.0+ (Oreo)",
-  "releaseDate": "2026-11-29T16:47:41.022Z",
+  "releaseDate": "2026-11-29T17:13:37.539Z",
   "published": true
 }
