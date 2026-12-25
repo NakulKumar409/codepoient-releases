@@ -1,20 +1,21 @@
 {
-  "id": "rel-v1-2-1",
-  "version": "1.2.1",
-  "versionCode": 13,
+  "id": "rel-v1-2-2",
+  "version": "1.2.2",
+  "versionCode": 14,
   "downloadUrl": "https://github.com/NakulKumar409/codepoient-releases/releases/latest/download/codepoint.apk",
-  "apkSizeMb": 93.28,
+  "apkSizeMb": 102.34,
   "packageName": "com.codepoint.app",
-  "sha256": "5bf20d4c7dbab554170f5361ed99821f9f4eb192d6f2f54709ee533cb6ef179b",
+  "sha256": "387b5fb95e9acdeee30232bad8f93f13a4dc97a78a84db8ab918e79a99433569",
   "githubReleaseUrl": "https://github.com/NakulKumar409/codepoient-releases/releases",
   "storageProvider": "github",
   "changelog": [
+    "Updated official CodePoient CP launcher icon",
     "Official CodePoint Android App Release",
     "All-India Placement Mock Tests & 100,000+ Practice Questions",
     "Performance, UI, and offline stability improvements"
   ],
   "forceUpdate": false,
   "minAndroidVersion": "Android 8.0+ (Oreo)",
-  "releaseDate": "2026-11-29T17:13:37.539Z",
+  "releaseDate": "2026-12-25T14:01:31.298Z",
   "published": true
 }
