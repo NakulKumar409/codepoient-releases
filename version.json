@@ -3,19 +3,19 @@
     "version":  "1.2.2",
     "versionCode":  14,
     "downloadUrl":  "https://github.com/NakulKumar409/codepoient-releases/releases/latest/download/codepoint.apk",
-    "apkSizeMb":  95.24,
+    "apkSizeMb":  98.05,
     "packageName":  "com.codepoint.app",
-    "sha256":  "9d19b848d89cb82723c7da93644b6f966458d6b21ff1e022283774bb3a9f2c6a",
+    "sha256":  "ee0538123c2d2ecebc0998552ea1c7614e2c420c3b2541163225a24c670c04a2",
     "githubReleaseUrl":  "https://github.com/NakulKumar409/codepoient-releases/releases",
     "storageProvider":  "github",
     "changelog":  [
-                      "Updated CodePoint Mobile v1.2.2 (Build 14) with Govt Mock Tests \u0026 Learning Sidebar updates",
-                      "Official CodePoint Android App Release",
-                      "All-India Placement Mock Tests \u0026 100,000+ Practice Questions",
-                      "High-contrast code blocks, compiler UI \u0026 offline stability improvements"
+                      "Fixed signup, login, email confirmation, and profile setup across web \u0026 mobile",
+                      "Centered safe-area modals, native DOB calendar picker, and keyboard-aware forms",
+                      "Real Android notification toggles (Push Notifications \u0026 daily Streak Reminders)",
+                      "Updated Patna contact info, SVG social icons, and CodePoient branding"
                   ],
     "forceUpdate":  false,
     "minAndroidVersion":  "Android 8.0+ (Oreo)",
-    "releaseDate":  "2026-12-26T12:58:24.330Z",
+    "releaseDate":  "2026-12-26T16:39:17.515Z",
     "published":  true
 }
