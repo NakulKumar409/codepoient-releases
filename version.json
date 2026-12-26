@@ -1,21 +1,21 @@
 {
-  "id": "rel-v1-2-2",
-  "version": "1.2.2",
-  "versionCode": 14,
-  "downloadUrl": "https://github.com/NakulKumar409/codepoient-releases/releases/latest/download/codepoint.apk",
-  "apkSizeMb": 102.34,
-  "packageName": "com.codepoint.app",
-  "sha256": "387b5fb95e9acdeee30232bad8f93f13a4dc97a78a84db8ab918e79a99433569",
-  "githubReleaseUrl": "https://github.com/NakulKumar409/codepoient-releases/releases",
-  "storageProvider": "github",
-  "changelog": [
-    "Updated official CodePoient CP launcher icon",
-    "Official CodePoint Android App Release",
-    "All-India Placement Mock Tests & 100,000+ Practice Questions",
-    "Performance, UI, and offline stability improvements"
-  ],
-  "forceUpdate": false,
-  "minAndroidVersion": "Android 8.0+ (Oreo)",
-  "releaseDate": "2026-12-25T14:01:31.298Z",
-  "published": true
+    "id":  "rel-v1-2-2",
+    "version":  "1.2.2",
+    "versionCode":  14,
+    "downloadUrl":  "https://github.com/NakulKumar409/codepoient-releases/releases/latest/download/codepoint.apk",
+    "apkSizeMb":  95.24,
+    "packageName":  "com.codepoint.app",
+    "sha256":  "9d19b848d89cb82723c7da93644b6f966458d6b21ff1e022283774bb3a9f2c6a",
+    "githubReleaseUrl":  "https://github.com/NakulKumar409/codepoient-releases/releases",
+    "storageProvider":  "github",
+    "changelog":  [
+                      "Updated CodePoint Mobile v1.2.2 (Build 14) with Govt Mock Tests \u0026 Learning Sidebar updates",
+                      "Official CodePoint Android App Release",
+                      "All-India Placement Mock Tests \u0026 100,000+ Practice Questions",
+                      "High-contrast code blocks, compiler UI \u0026 offline stability improvements"
+                  ],
+    "forceUpdate":  false,
+    "minAndroidVersion":  "Android 8.0+ (Oreo)",
+    "releaseDate":  "2026-12-26T12:58:24.330Z",
+    "published":  true
 }
